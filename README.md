@@ -8,10 +8,13 @@ A small calculator that opens as a popup from the Chrome toolbar. It works with 
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Permissions: none](https://img.shields.io/badge/permissions-none-brightgreen)
+[![Live demo](https://img.shields.io/badge/demo-live-00C7B7?logo=netlify&logoColor=white)](https://curious-queijadas-calculator.netlify.app/)
 
-[Features](#features) · [Installation](#installation) · [How it works](#how-it-works) · [Contributing](#contributing) · [License](#license)
+[Live demo](https://curious-queijadas-calculator.netlify.app/) · [Features](#features) · [Installation](#installation) · [How it works](#how-it-works) · [Contributing](#contributing) · [License](#license)
 
-![The calculator popup with a peach display and a grid of blue and red buttons](docs/screenshot.png)
+**▶ [Try the calculator live at curious-queijadas-calculator.netlify.app](https://curious-queijadas-calculator.netlify.app/)**. This is the same calculator as a web page, so you can try it before installing the extension.
+
+[![The calculator popup with a peach display and a grid of blue and red buttons](docs/screenshot.png)](https://curious-queijadas-calculator.netlify.app/)
 
 ---
 
@@ -75,7 +78,7 @@ To pick up code changes, click the reload icon on the extension's card in `chrom
 
 ### Run it without installing
 
-`index.html` is a normal web page, so you can also open it directly in any browser to try the calculator.
+`index.html` is a normal web page, so you can try the calculator in the [live demo](https://curious-queijadas-calculator.netlify.app/), or open `index.html` directly in any browser.
 
 ## Usage
 
